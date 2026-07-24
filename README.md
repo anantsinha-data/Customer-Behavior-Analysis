@@ -56,12 +56,9 @@ This project demonstrates an end-to-end data analytics workflow by combining \*\
 
 
 
-\# 📊 Dashboard Preview
+## 📊 Dashboard Preview
 
-
-
-!\[Dashboard](Dashboard.png)
-
+![Customer Behavior Dashboard](Dashboard.png)
 
 
 \---
